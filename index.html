@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bency Baby | Python Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            color: #333;
+            background-color: #f5f6fa;
+            line-height: 1.6;
+        }
+        a {
+            text-decoration: none;
+        }
+
+        /* Header */
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 60px 20px 20px;
+            text-align: center;
+            position: relative;
+        }
+        header img { 
+            width: 140px;
+            height: 140px;
+            border-radius:50%; 
+            border: 4px solid white; 
+            margin-bottom: 15px; 
+            object-fit: cover; 
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+        header p {
+            margin: 5px 0;
+            font-size: 1.1em;
+        }
+
+        /* Navigation */
+        nav {
+            background: #2e7d32;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #c8e6c9;
+        }
+
+        /* Sections */
+        section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h2 {
+            color: #4CAF50;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #4CAF50;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* Cards */
+        .skills, .projects, .experience, .education, .certifications {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .skill, .project, .job, .edu, .cert {
+            background: white;
+            padding: 20px;
+            flex: 1 1 calc(45% - 20px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .skill:hover, .project:hover, .job:hover, .edu:hover, .cert:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .project a, .job a, .cert a {
+            color: #4CAF50;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        footer a {
+            color: #4CAF50;
+            margin: 0 10px;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px){
+            .skill, .project, .job, .edu, .cert {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <img src="bency.jpg" alt="Bency Baby">
+    <h1>Bency Baby</h1>
+    <p>Python Backend Developer | Alappuzha, Kerala, India</p>
+    <p>Email: bencyb29@gmail.com | Phone: 9656323075</p>
+    <p>
+        <a href="https://github.com/bencyb" target="_blank">GitHub</a> | 
+        <a href="https://www.linkedin.com/in/bency-baby" target="_blank">LinkedIn</a>
+    </p>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- About -->
+<section id="about">
+    <h2>Professional Summary</h2>
+    <p>
+        Python Backend Developer with 4+ years of experience designing and developing scalable RESTful APIs and backend systems using Django, Django REST Framework (DRF), Flask, and PostgreSQL.
+        Skilled in database optimization, cloud integration, and writing clean, maintainable code.
+        Passionate about building reliable and efficient backend solutions to solve complex problems.
+    </p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <div class="skill">Python, OOP</div>
+        <div class="skill">Backend Development, PyTest, DRF Test Framework</div>
+        <div class="skill">Django, Django REST Framework, Flask</div>
+        <div class="skill">PostgreSQL, MySQL, NoSQL (DynamoDB)</div>
+        <div class="skill">AWS, Docker, Linux, Jenkins, CI/CD</div>
+        <div class="skill">HTML, CSS, JavaScript</div>
+        <div class="skill">Git, GitHub, GitHub Copilot, Postman, VS Code</div>
+        <div class="skill">Agile/Scrum, Workflow, Code Reviews</div>
+    </div>
+</section>
+
+<!-- Experience -->
+<section id="experience">
+    <h2>Professional Experience</h2>
+    <div class="experience">
+        <div class="job">
+            <h3>Python Developer | Panasa Technology Pvt. Ltd. (Jul 2023 - Dec 2025)</h3>
+            <ul>
+                <li>Developed scalable REST APIs using Django with clean architecture and modular design.</li>
+                <li>Enhanced ORM query performance, reducing redundant database hits.</li>
+                <li>Integrated external services and cloud storage in production workflows.</li>
+            </ul>
+        </div>
+        <div class="job">
+            <h3>Software Developer | Techwingsys (Dec 2020 - Mar 2023)</h3>
+            <ul>
+                <li>Built secure authentication flows and RESTful APIs using Django and DRF.</li>
+                <li>Collaborated with frontend teams to align API structure and delivery.</li>
+            </ul>
+        </div>
+        <div class="job">
+            <h3>Associate Software Developer | Riss Technologies (Sept 2018 - Mar 2019)</h3>
+            <ul>
+                <li>Contributed to full-stack development with a focus on backend modules.</li>
+                <li>Used Django ORM and raw SQL for optimized database interactions.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Neptik</h3>
+            <p><strong>Tech Stack:</strong> Python, MySQL, Flask</p>
+            <ul>
+                <li>Designed an email outreach engine automating campaign scheduling, tracking, and rescheduling.</li>
+                <li>Implemented timezone-aware scheduling with randomized delays and multi-sender distribution.</li>
+                <li>Automated queue management to ensure continuous campaign execution.</li>
+            </ul>
+        </div>
+        <div class="project">
+            <h3>SEND2</h3>
+            <p><strong>Tech Stack:</strong> Python, Django, DRF, PostgreSQL</p>
+            <ul>
+                <li>Developed a real-time price comparison app for international money transfers.</li>
+                <li>Empowered users with transparency in remittance costs and faster selection of the best service.</li>
+            </ul>
+        </div>
+        <div class="project">
+            <h3>Dialect-TASC Workflow</h3>
+            <p><strong>Tech Stack:</strong> Python, Django, PostgreSQL</p>
+            <ul>
+                <li>Designed an automated workflow engine for efficient task scheduling, assignment, and execution.</li>
+            </ul>
+        </div>
+        <div class="project">
+            <h3>Virtual Health App</h3>
+            <p><strong>Tech Stack:</strong> Python, Flask, HTML, CSS, JavaScript, MySQL</p>
+            <ul>
+                <li>Implemented backend for secure appointment scheduling and patient–doctor communication workflows.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Education -->
+<section id="education">
+    <h2>Education</h2>
+    <div class="education">
+        <div class="edu">
+            <h3>Master of Computer Applications | MACFAST-Thiruvalla (2019)</h3>
+            <p>CGPA: 7.9 | MG University</p>
+        </div>
+        <div class="edu">
+            <h3>Bachelor of Computer Applications | PMG-Thiruvalla (2017)</h3>
+            <p>CGPA: 7.5 | MG University</p>
+        </div>
+        <div class="edu">
+            <h3>HSE-Science | MTHSS-Venmoney (2014)</h3>
+            <p>CGPA: 8.25 | Kerala</p>
+        </div>
+        <div class="edu">
+            <h3>SSLC | JMHS-Kodukulanji (2012)</h3>
+            <p>CGPA: 9.0 | Kerala</p>
+        </div>
+    </div>
+</section>
+
+<!-- Certifications -->
+<section id="certifications">
+    <h2>Certifications</h2>
+    <div class="certifications">
+        <div class="cert">Data Science Certification</div>
+        <div class="cert">Google Fundamentals of Digital Marketing</div>
+        <div class="cert">AWS Services Fundamentals</div>
+        <div class="cert">Python Django 101</div>
+        <div class="cert">Microsoft Copilot Studio</div>
+        <div class="cert">Scientific Innovation for Sustainable Development</div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: bencyb29@gmail.com</p>
+    <p>Phone: 9656323075</p>
+    <p>
+        <a href="https://github.com/bencyb" target="_blank">GitHub</a> | 
+        <a href="https://www.linkedin.com/in/bency-baby" target="_blank">LinkedIn</a>
+    </p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 | Backend enthusiast | Portfolio by Bency Baby</p>
+</footer>
+
+</body>
+</html>
